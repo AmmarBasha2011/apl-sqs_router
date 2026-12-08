@@ -1,0 +1,20 @@
+{
+  "name": "sqs_router",
+  "package": "sqs-router",
+  "version": "1.0.0",
+  "title": "مكتبة sqs_router — مكتبة sqs_router للغة APL للغة APL",
+  "description": "مكتبة sqs_router للغة APL. كلمات عربية للغة APL تلف حزمة sqs_router.",
+  "entry": "sqs_router_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sqs-router"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqs_router"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqs_router"
+}
