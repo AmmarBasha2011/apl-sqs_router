@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة sqs_router للغة APL
 
 مكتبة sqs_router للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sqs_router`.
